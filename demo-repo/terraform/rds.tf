@@ -21,7 +21,7 @@ resource "aws_db_instance" "orders" {
   identifier             = "${local.app}-prod"
   engine                 = "postgres"
   engine_version         = "16.3"
-  instance_class         = "db.r6g.2xlarge"
+  instance_class         = "db.r6g.large"
   allocated_storage      = 100
   storage_type           = "gp3"
   db_name                = "orders"
